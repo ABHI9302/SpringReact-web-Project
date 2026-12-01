@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: E-CommerceBackend
+  datasource:
+    # MySQL (default). The database "shopsy" is created automatically.
+    url: "${DB_URL:jdbc:mysql://localhost:3306/shopsy?createDatabaseIfNotExist=true&serverTimezone=UTC}"
+    username: root
+    password: tiger
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+app:
+  jwt:
+    # must be at least 32 characters. Override with env var JWT_SECRET in production!
+    secret: "${JWT_SECRET:change-this-to-a-long-random-secret-key-123456}"
+    expiration-ms: 86400000
+  cors:
+    origin: "http://localhost:5173/"

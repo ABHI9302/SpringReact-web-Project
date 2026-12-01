@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/E-CommerceBackend.iml" filepath="$PROJECT_DIR$/.idea/E-CommerceBackend.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/E-CommerceBackend-Fixed.iml" filepath="$PROJECT_DIR$/.idea/E-CommerceBackend-Fixed.iml" />
     </modules>
   </component>
 </project>
